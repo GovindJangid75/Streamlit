@@ -290,7 +290,7 @@ Contributions, improvements, and suggestions are welcome! To contribute:
 5. **Push**: `git push origin feature/your-feature-name`
 6. **Open** a Pull Request with a clear description of what you changed and why
 
-Please keep code clean, well-commented, and consistent with the existing structure.
+Please keep code clean, well-commented, and consistent with the existing structure..
 
 ---
 
